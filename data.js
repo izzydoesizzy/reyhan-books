@@ -1760,6 +1760,25 @@ const BOOKS = [
     "coverIsbn": "1338680633",
     "goodreadsUrl": "https://www.goodreads.com/book/show/54776562-azmina-the-gold-glitter-dragon",
     "pages": 144
+  },
+  {
+    "id": "magic-tree-house-04",
+    "title": "Magic Tree House: Pirates Past Noon (The Graphic Novel)",
+    "series": "Magic Tree House",
+    "seriesNumber": 4,
+    "author": "Mary Pope Osborne, adapted by Jenny Laird",
+    "dateRead": "2026-11-22",
+    "displayDateRead": "November 22, 2026",
+    "goodreadsRating": 4.18,
+    "synopsis": "The magic tree house whisks Jack and Annie to a tropical island long ago, where they stumble into a band of pirates burying treasure. Now they have to outwit Captain Bones and his crew, solve a mystery, and find their way home before the pirates catch them.",
+    "coverFile": "covers/magic-tree-house-04.jpg",
+    "amazonUsUrl": "https://www.amazon.com/dp/0593174836",
+    "amazonUsExact": true,
+    "amazonCaUrl": "https://www.amazon.ca/dp/0593174836",
+    "amazonCaExact": true,
+    "coverIsbn": "0593174836",
+    "goodreadsUrl": "https://www.goodreads.com/book/show/61305764",
+    "pages": 176
   }
 ];
 
