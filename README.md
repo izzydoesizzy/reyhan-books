@@ -1,6 +1,6 @@
 # 📚 Reyhan's Reading List
 
-**Total Books Read: 66**
+**Total Books Read: 68**
 
 A running log of every book Reyhan and I have read together.
 
@@ -24,7 +24,7 @@ A running log of every book Reyhan and I have read together.
 |---|-------|--------|-----------|
 | 3 | A Warm Welcome | Erica David | February 2026 |
 
-### Dragon Masters — by Tracey West (complete: 31/31, plus the special edition guide)
+### Dragon Masters — by Tracey West (32 read so far, plus the special edition guide)
 
 | # | Title | Author | Date Read |
 |---|-------|--------|-----------|
@@ -59,6 +59,7 @@ A running log of every book Reyhan and I have read together.
 | 29 | Magic of the Wizard Dragon | Tracey West | June 2026 |
 | 30 | Vortex of the Chaos Dragon | Tracey West | June 2026 |
 | 31 | Defending the Swamp Dragon | Tracey West | July 18, 2026 |
+| 32 | Heart of the Ruby Dragon | Tracey West | December 29, 2026 |
 | — | The Epic Guide to Dragon Masters (Special Edition) | Tracey West | October 2, 2026 |
 
 ### Llama Quest — by Megan Reyes (complete: 4/4)
@@ -123,13 +124,14 @@ A running log of every book Reyhan and I have read together.
 |---|-------|--------|-----------|
 | 1 | The Magic Mirror | Anna Staniszewski | August 18, 2026 |
 
-### Magic Tree House — Graphic Novels (adapted by Jenny Laird) (3 read so far)
+### Magic Tree House — Graphic Novels (adapted by Jenny Laird) (4 read so far)
 
 | # | Title | Author | Date Read |
 |---|-------|--------|-----------|
 | 1 | Dinosaurs Before Dark (The Graphic Novel) | Mary Pope Osborne | September 11, 2026 |
 | 2 | The Knight at Dawn (The Graphic Novel) | Mary Pope Osborne | August 19, 2026 |
 | 3 | Mummies in the Morning (The Graphic Novel) | Mary Pope Osborne | September 7, 2026 |
+| 4 | Pirates Past Noon (The Graphic Novel) | Mary Pope Osborne | November 22, 2026 |
 
 ### Geronimo Stilton — by Geronimo Stilton (1 read so far)
 
@@ -215,6 +217,8 @@ A running log of every book Reyhan and I have read together.
 | September 11, 2026 | Dinosaurs Before Dark (The Graphic Novel) | Magic Tree House #1 | Mary Pope Osborne |
 | October 2, 2026 | The Epic Guide to Dragon Masters (Special Edition) | Dragon Masters | Tracey West |
 | October 5, 2026 | Azmina the Gold Glitter Dragon | Dragon Girls #1 | Maddy Mara |
+| November 22, 2026 | Pirates Past Noon (The Graphic Novel) | Magic Tree House #4 | Mary Pope Osborne |
+| December 29, 2026 | Heart of the Ruby Dragon | Dragon Masters #32 | Tracey West |
 
 ---
 

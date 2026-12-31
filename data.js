@@ -1760,6 +1760,44 @@ const BOOKS = [
     "coverIsbn": "1338680633",
     "goodreadsUrl": "https://www.goodreads.com/book/show/54776562-azmina-the-gold-glitter-dragon",
     "pages": 144
+  },
+  {
+    "id": "magic-tree-house-04",
+    "title": "Magic Tree House: Pirates Past Noon (The Graphic Novel)",
+    "series": "Magic Tree House",
+    "seriesNumber": 4,
+    "author": "Mary Pope Osborne, adapted by Jenny Laird",
+    "dateRead": "2026-11-22",
+    "displayDateRead": "November 22, 2026",
+    "goodreadsRating": 4.18,
+    "synopsis": "The magic tree house whisks Jack and Annie to a tropical island long ago, where they stumble into a band of pirates burying treasure. Now they have to outwit Captain Bones and his crew, solve a mystery, and find their way home before the pirates catch them.",
+    "coverFile": "covers/magic-tree-house-04.jpg",
+    "amazonUsUrl": "https://www.amazon.com/dp/0593174836",
+    "amazonUsExact": true,
+    "amazonCaUrl": "https://www.amazon.ca/dp/0593174836",
+    "amazonCaExact": true,
+    "coverIsbn": "0593174836",
+    "goodreadsUrl": "https://www.goodreads.com/book/show/61305764",
+    "pages": 176
+  },
+  {
+    "id": "dragon-masters-32",
+    "title": "Heart of the Ruby Dragon",
+    "series": "Dragon Masters",
+    "seriesNumber": 32,
+    "author": "Tracey West",
+    "dateRead": "2026-12-29",
+    "displayDateRead": "December 29, 2026",
+    "goodreadsRating": null,
+    "synopsis": "An evil fairy queen has captured the royal family of Bracken, and the only way to stop her is with three magical dragon gems. Drake, Worm, Bo, and Shu travel to the Land of Peace to find a Ruby Dragon, but getting the dragon's special heart gem won't be easy.",
+    "coverFile": "covers/dragon-masters-32.jpg",
+    "amazonUsUrl": "https://www.amazon.com/dp/9798225003326",
+    "amazonUsExact": true,
+    "amazonCaUrl": "https://www.amazon.ca/dp/9798225003326",
+    "amazonCaExact": true,
+    "coverIsbn": "9798225003326",
+    "goodreadsUrl": "https://www.goodreads.com/search?q=9798225003326",
+    "pages": 96
   }
 ];
 
