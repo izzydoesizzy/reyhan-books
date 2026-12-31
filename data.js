@@ -1779,6 +1779,25 @@ const BOOKS = [
     "coverIsbn": "0593174836",
     "goodreadsUrl": "https://www.goodreads.com/book/show/61305764",
     "pages": 176
+  },
+  {
+    "id": "dragon-masters-32",
+    "title": "Heart of the Ruby Dragon",
+    "series": "Dragon Masters",
+    "seriesNumber": 32,
+    "author": "Tracey West",
+    "dateRead": "2026-12-29",
+    "displayDateRead": "December 29, 2026",
+    "goodreadsRating": null,
+    "synopsis": "An evil fairy queen has captured the royal family of Bracken, and the only way to stop her is with three magical dragon gems. Drake, Worm, Bo, and Shu travel to the Land of Peace to find a Ruby Dragon, but getting the dragon's special heart gem won't be easy.",
+    "coverFile": "covers/dragon-masters-32.jpg",
+    "amazonUsUrl": "https://www.amazon.com/dp/9798225003326",
+    "amazonUsExact": true,
+    "amazonCaUrl": "https://www.amazon.ca/dp/9798225003326",
+    "amazonCaExact": true,
+    "coverIsbn": "9798225003326",
+    "goodreadsUrl": "https://www.goodreads.com/search?q=9798225003326",
+    "pages": 96
   }
 ];
 
